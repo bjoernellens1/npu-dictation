@@ -1,0 +1,46 @@
+# Qualification profile for Voxtype 1.3.2. Set the bridge URL and model before use.
+engine = "whisper"
+state_file = "auto"
+
+[hotkey]
+enabled = false
+
+[audio]
+keep_failed_recordings = false
+
+[whisper]
+mode = "remote"
+remote_endpoint = "http://127.0.0.1:8765/v1"
+remote_model = "SET_QUALIFIED_ASR_MODEL"
+language = "auto"
+translate = false
+streaming = false
+
+[output]
+mode = "paste"
+driver_order = ["eitype"]
+paste_keys = "auto"
+paste_keys_terminal = "ctrl+shift+v"
+auto_submit = false
+# A successful clipboard write provides the copy path if portal input fails.
+restore_clipboard = false
+fallback_to_clipboard = true
+keep_undelivered_text = true
+
+[output.notification]
+on_recording_start = true
+on_recording_stop = true
+on_transcription = false
+
+[text]
+lard_disfluency = false
+punctuation_casing = false
+spoken_punctuation = false
+filter_filler_words = false
+collapse_restarts = false
+repair_sentence_breaks = false
+format_numbers = false
+smart_auto_submit = false
+
+[history]
+enabled = false

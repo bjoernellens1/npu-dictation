@@ -1,0 +1,67 @@
+{
+  "r2t2:1.7b": {
+    "directory": "Confucius4-R2T2-NPU2",
+    "source": "https://huggingface.co/FastFlowLM/Confucius4-R2T2-NPU2/resolve/3dfad3a206d8deb79e960a17d32f781e36070053",
+    "sha256": {
+      "config.json": "9c76e44de215026fdb4689b735b44840fbd50091056b14122cdd7b81dadc9d3f",
+      "MODEL_LICENSE": "4d9321cdad58182faa878b015de7d60069881614ddd7571de70f751a9b8e3811",
+      "README.md": "a81bcedb0f005d0c18e3e7d53f5db6cdd89d9ac9b2710feb7e76ce069ac48a30",
+      "chat_template.jinja": "a103579066642f0e035873f12de6046a1bbc909a7a2833732fda9fd6bc7c528d",
+      "tokenizer_config.json": "91ab46947012502d44be9d559a476c79af69336e1d50bef71ed5483c7293ded6",
+      "tokenizer.json": "0499602714160467f2d68b910651d6216020689f1e016be87a2d0019ee3baeab",
+      "npu_q41.q4nx": "0cda6c080b8e3f6508c817d96ee62be4a3b305912ac909bcfa9c53ead05f5953",
+      "audio_weight.q4nx": "03cc7ea3e03ff34d4535015e5062fbda842aae785bfe0d841bb6ed55a5a91e6f",
+      "model.q4nx": "f21697c987e1df471e3772ee8170ebceaadf0396217ce4abd69f285d5b8fb8fb"
+    }
+  },
+  "whisper-v3:turbo": {
+    "directory": "Whisper-V3-Turbo-NPU2",
+    "source": "https://huggingface.co/FastFlowLM/Whisper-V3-Turbo-NPU2/resolve/611f2e150c4d61fc52780c17cd2f1d2c1675fd74",
+    "sha256": {
+      "config.json": "54481b3c31d2fc953ed383ec5670109bb4cbcaf1892e73ba568cbd23583688aa",
+      "tokenizer.json": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+      "tokenizer_config.json": "c5486679eb96d17356cc53c6c3533009cc151d0015075f2eef482dfe8484c863",
+      "model.q4nx": "8fb97604bf5762ee26efa696cfc9eb70724110358c7b4ca628a7973bf8a16291"
+    }
+  },
+  "qwen3.5:0.8b": {
+    "directory": "Qwen3.5-0.8B-NPU2",
+    "source": "https://huggingface.co/FastFlowLM/Qwen3.5-0.8B-NPU2/resolve/1d16e5eaa2508889fb88eb1bfab1921a30a1a466",
+    "sha256": {
+      "README.md": "87a163af54f32fa608a0f8d3ac67945c53dd2b4a7c96740b3d7fdc28e8458864",
+      "chat_template.jinja": "0537aa8f59cf80f23dfd42253649959caf944d50f4214ce6b3efb766ce0bd079",
+      "config.json": "a571afa7fca18a6ecb4c0c2dbc7758204b442804056280e85d4e2d6c582c70c3",
+      "model.q4nx": "787428ffe87be5e3e5a8fcaf241844b69896ca0c74a41f2432c436739f7ba4e4",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_config.json": "485aad30cae5f2280d6050a01f9160c435ee5aeabaf4fda7dd59b76ccc8b1f4c",
+      "vision_weight.q4nx": "94e6b19043bf1d07645ee1e0a44b44016abb881801027b39656b7f7872f8fc18"
+    }
+  },
+  "qwen3.5:2b": {
+    "directory": "Qwen3.5-2B-NPU2",
+    "source": "https://huggingface.co/FastFlowLM/Qwen3.5-2B-NPU2/resolve/a78d639cbf2244a42cf79abdfac235c6dc67f996",
+    "sha256": {
+      "README.md": "c0e83a849c776e6fa843d011f023132d942a0f0140d903205bf1c363adad2275",
+      "chat_template.jinja": "0537aa8f59cf80f23dfd42253649959caf944d50f4214ce6b3efb766ce0bd079",
+      "config.json": "b07840163e9e0c3567d6b112222fa14fbbbff61bca3aa487bc432e19426f5940",
+      "model.q4nx": "cb07e36b8997f1ee680317b46fb6b3ded1544ddbc54d44404d4d3a4a84ca1ee2",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_config.json": "613f1afe2956c1288f548c052476a936fd6d908da9e0f98a07f48e55e662e232",
+      "vision_weight.q4nx": "508c9381e69173b838650cc0b97a81196eb438be692999436be7d518ffd4ebf2"
+    }
+  },
+  "gemma4e-flash:e2b": {
+    "directory": "Gemma4-E2B-IT-NPU2",
+    "source": "https://huggingface.co/FastFlowLM/Gemma4-E2B-IT-NPU2/resolve/b635aea7b33c1cd3eb2451ff76c72e5e65a2929e",
+    "sha256": {
+      "README.md": "92efaf56e4358ed67b1597fa12d9e396ca480707334300fddfb131de15162e47",
+      "audio_weight.q4nx": "48d4632ee75ba1fdf40b8369d5961b1edfc86152e51d585aa6bd37b31f6f4895",
+      "chat_template.jinja": "2f1b4d75d067bae3fe44e676721c7f077d243bc007156cb9c2f8b5836613d082",
+      "config.json": "f544cd77796f3fc76a49dd9dd7ee99bdaca00a24ed6a55900b4c08624d76d9db",
+      "model.q4nx": "aaca4bf5592804f0752c9f5fb7b4cce2f517fd869ef1d8181b209c8b6dbf2a87",
+      "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+      "tokenizer_config.json": "e592c513cc86edf9962b9a4072f034c20f3c1facfbb2f1c60de8391774c4786e",
+      "vision_weight.q4nx": "40afff1f6328316add06a1b890f7835f8df246efdebbea84d84ebf513e1c3de6"
+    }
+  }
+}

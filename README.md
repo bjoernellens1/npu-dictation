@@ -1,16 +1,35 @@
 # NPU Dictation
 
-Local, cross-platform voice dictation integration and reproducible evaluation for Apple Silicon and AMD XDNA 2. Prefer NPU execution, preserve a CPU fallback, and keep the desktop client interchangeable.
+Local voice dictation for AMD XDNA2 and Apple Silicon. OpenWhispr provides
+recording, shortcuts and insertion. Both pilots use Parakeet V3 with an
+accelerated encoder and CPU decoding.
 
-## Quick start
-1. Read [macOS](docs/macos.md) or [Fedora](docs/fedora.md).
-2. Run `bash scripts/diagnose.sh > diagnostics.txt` and inspect before sharing.
-3. Start the selected local inference server according to its upstream documentation.
-4. Run `python3 scripts/probe.py --base http://127.0.0.1:PORT/v1 --chat-model MODEL --audio sample.wav --stt-model MODEL --out results/run.json` (replace placeholders; either workload can be tested independently).
-5. Follow [benchmark protocol](docs/benchmark.md) and [monitoring guide](docs/monitoring.md) and record actual device placement.
+## Run the pilot
+
+Install the Fedora 44 KDE RPM with the qualified XDNA runtime, or build
+and install the Apple Silicon ZIP. Both profiles use a local
+transcription endpoint with cleanup disabled.
+[Installation](docs/pilot-release.md) · [Fedora packaging](packaging/fedora/README.md) ·
+[Mac packaging](packaging/macos/README.md)
 
 ## Status
-No hardware measurements yet. OpenWhispr is a candidate frontend, not a verified end-to-end NPU integration. Both endpoints, desktop insertion, and actual accelerator placement must be validated. No claim of exclusive NPU execution is made.
+
+Fedora Parakeet reached 1.55% mixed German–English word error rate and
+1.17 seconds warm API p95 on the held-out corpus. One physical Fedora
+dictation passed through microphone capture and paste. The Mac Parakeet
+package transcribed WebM locally on the M5 Pro, and a process sample
+confirmed Apple Neural Engine activity. The live Mac paste check used
+the earlier Whisper pilot. The [release verification](docs/pilot-release.md#verification)
+tracks the remaining pilot checks.
+[Fedora results](results/2026-12-07-fedora-qualification.md) ·
+[Mac results](docs/macos.md#packaged-parakeet-transport)
+
+## Development
+
+Use `scripts/diagnose.sh` and `scripts/probe.py` during backend setup.
+Keep qualification and the optional LLM correction preview outside the
+normal launcher. [Benchmark protocol](docs/benchmark.md) ·
+[Device monitoring](docs/monitoring.md) · [Correction preview](docs/voice-pipeline.md)
 
 ## Upstream projects
 - https://github.com/OpenWhispr/openwhispr

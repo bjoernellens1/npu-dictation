@@ -2,8 +2,17 @@ __pycache__/
 *.wav
 *.mp3
 *.m4a
+*.webm
 *.log
+!/packaging/fedora/openwhispr-pilot-leveldb/000003.log
 .env*
 diagnostics.txt
 telemetry.jsonl
 results/raw/
+/dist/
+*.rpm
+*.tar.zst
+/scripts/macos_parakeet/.build/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

@@ -1,0 +1,461 @@
+{
+  "dataset": "Perle-ai/ASR_Code_Switch",
+  "revision": "1cc5950241e02500c43e39e8f37cce93c2dca5fb",
+  "metadata": "data/german_english/metadata.jsonl",
+  "metadata_sha256": "6063ad6a34a5265be2d752a8efd2f0eaa6721fa9396c065712301a4f85ba048f",
+  "selection": [
+    {
+      "id": "perle-032",
+      "metadata_line": 32,
+      "source": "data/german_english/audio/97e2fdff-247a-40c4-9616-f26d11cb4166.mp3",
+      "source_sha256": "9dfe0b9b750cde8d5f383bea604c4944b327e70b598e482358bdfc35c03b39a7",
+      "wav_sha256": "76021cf7791f9a007929c8fc5b1decacb5b8230d966ed907d2ea44974a34d999",
+      "terms": [
+        "JavaScript framework",
+        "Codebasis"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-047",
+      "metadata_line": 47,
+      "source": "data/german_english/audio/9b403b8e-014c-4562-8d66-feb95f2cc6ec.mp3",
+      "source_sha256": "51b6c7153a68d5105bc3e7c9a9346fa4a3aa76c4d21a9e69d462f2108c948cf9",
+      "wav_sha256": "e9313181c12ee6937140ed30a289cc0c004ea224e19a1e33d084a0c6251a9be9",
+      "terms": [
+        "Bug",
+        "variable name"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-059",
+      "metadata_line": 59,
+      "source": "data/german_english/audio/e3974274-d74e-43fe-bea3-de97cd4f64cd.mp3",
+      "source_sha256": "52e1e627dbc5a8a59e1fb4425b2d909ed27ae7804eadeb72ef1a3f800bf1337a",
+      "wav_sha256": "e2371ce1231633f1e87a48e0b8a585db8bcc429453222e30da11cd4425b82055",
+      "terms": [
+        "API integration"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        },
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-062",
+      "metadata_line": 62,
+      "source": "data/german_english/audio/cb42349c-b367-4577-ba06-9ce70e96300b.mp3",
+      "source_sha256": "c0d139b4568147df5bd338f5277ab876aa1a34ebb3bc4d34e3c7a7617fa87ab5",
+      "wav_sha256": "72ba163a4c49f74ae2fb50bba0bc3438f1095fecaeda0d2edd14204a417e2dc7",
+      "terms": [
+        "legacy code",
+        "scalability"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        },
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-063",
+      "metadata_line": 63,
+      "source": "data/german_english/audio/d87ffc3b-23e8-46ce-90aa-93b217d9e584.mp3",
+      "source_sha256": "eca622f191cdbeba3c68de806441af469e49d7a8a75ced9f771975d1979fe2b4",
+      "wav_sha256": "20991a5182466ff6d65d3220e80b401ddc91def615edaf25b52af5909c6836ab",
+      "terms": [
+        "server",
+        "Verbindungsproblem"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        },
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-095",
+      "metadata_line": 95,
+      "source": "data/german_english/audio/1fae9ef3-5df2-49cd-ac1a-a27237f77139.mp3",
+      "source_sha256": "08bafa38661104501c7f913a21fffb859d500352a87268b71dbf279b05107e04",
+      "wav_sha256": "ad7c6bdc88f65e53564666bfd6f15f1ef555b410ccd4a69304a221a68e70e8d9",
+      "terms": [
+        "security features",
+        "Zwei-Faktor-Authentifizierung"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-100",
+      "metadata_line": 100,
+      "source": "data/german_english/audio/8baf5868-916a-43cc-90d4-11e3145b04cd.mp3",
+      "source_sha256": "50786dd12dcc399160e2d67288671f6174bf52db9c51cf45c5885763dd8f6295",
+      "wav_sha256": "5b9df6b860049fc76e382497ded55f6112823f1592bedce9237d2527664055f2",
+      "terms": [
+        "Software-Update",
+        "drivers"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-107",
+      "metadata_line": 107,
+      "source": "data/german_english/audio/80d916e6-ebe1-4ccf-86e4-f8732f9a51e0.mp3",
+      "source_sha256": "635520d5b4bf0059dcf6b13c4e2242cf5aafe9f469a741dcd326c5f9292f8580",
+      "wav_sha256": "8024375e7f8d445882b5f905b3427d011a974935876e295ad43a63321e41b1fb",
+      "terms": [
+        "kompiliert"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        },
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-122",
+      "metadata_line": 122,
+      "source": "data/german_english/audio/d7ac44a2-791e-43b1-bf5a-dd4e181cff29.mp3",
+      "source_sha256": "6806f728fac3cd85e0b821d588c0ffb7f6c0dfbd635a75b1993fed1786cd33fd",
+      "wav_sha256": "55073677370f995df3c9c5b3eeeb2c63076ec34cb55ab74c4c06df6755538bba",
+      "terms": [
+        "user interface"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-127",
+      "metadata_line": 127,
+      "source": "data/german_english/audio/43209328-a0c8-4f6f-b3cd-f2f9624dabc3.mp3",
+      "source_sha256": "53a4d403317db9ebaa42241deaae9b2d9dab7f48e4eb14e7bf3158295e02d6ce",
+      "wav_sha256": "4b16cb1eeb49a0cfa9497d631450c0528d45b106eeb4a5c86893847d761d4eaf",
+      "terms": [
+        "user interface"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        },
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-131",
+      "metadata_line": 131,
+      "source": "data/german_english/audio/175d062b-d9d0-42d3-b237-f621890d99fe.mp3",
+      "source_sha256": "88927421e638b8fe4ec9d1cd31ccd2f3d3fe56ce38cd768a0452894a7d0b422e",
+      "wav_sha256": "860e8e575165e728e2d6170eeec2a5bde0450e2fd98f03d0c18759d44cf4b262",
+      "terms": [
+        "framework",
+        "Fehlermeldungen"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-166",
+      "metadata_line": 166,
+      "source": "data/german_english/audio/175c4a49-f11a-481b-9fd4-c26c6c918ee6.mp3",
+      "source_sha256": "23454069265b2200ae53cf30ac649461d8244ee54f1d6df307f0cf749ccf9c29",
+      "wav_sha256": "fc09519663cfa5b41870bd3c45758616a709491f981df6d901cdd1cb2f79d61b",
+      "terms": [
+        "user interface"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": false
+        },
+        {
+          "direction": "en-de",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-179",
+      "metadata_line": 179,
+      "source": "data/german_english/audio/421eef6c-7b7f-478d-9bda-93e864d5588a.mp3",
+      "source_sha256": "96d104435a6f12b7c2b889ea3618c8e1225d3edc6016c150c7629aef53a54b31",
+      "wav_sha256": "20483f80b5c663e2e32fac58a89f66ce231c0089ad0a43db2a2a385245c5125f",
+      "terms": [
+        "Designänderung"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-184",
+      "metadata_line": 184,
+      "source": "data/german_english/audio/da2eb039-0225-447c-8790-5a1645fcb6fc.mp3",
+      "source_sha256": "33739a3c34dba370e870ecbcd58b794b0f7f4fd5bc57db5954150ba32f0e98c2",
+      "wav_sha256": "8ff725e8674f1507105a88838dde1e2b0b0522510b5209612e1717aab39090e7",
+      "terms": [
+        "Anwendung",
+        "Video hochzuladen"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-208",
+      "metadata_line": 208,
+      "source": "data/german_english/audio/c4e3e03f-2ee1-4314-ac67-08575c0338c0.mp3",
+      "source_sha256": "b53d1b1a62b444d351a7217a033a1917998421cbbe5204978e82256024cd0b90",
+      "wav_sha256": "f3f9aaad24d099fcf842578d84cb7af48722c07d91aad06276456aeea87ed454",
+      "terms": [
+        "software update",
+        "system configuration"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-223",
+      "metadata_line": 223,
+      "source": "data/german_english/audio/86e481a3-ed01-4c84-91aa-1696b5d81722.mp3",
+      "source_sha256": "d223be5a6144380e27a7a0884f0c97f118559595732698cb4e50fe4f3a4fe507",
+      "wav_sha256": "5dfedce5125fd7b54f9ad39edad810b1ee2535d15ad351bdf27a492c2fbb8638",
+      "terms": [
+        "security fixes"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        },
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-260",
+      "metadata_line": 260,
+      "source": "data/german_english/audio/99ff5059-4bdd-41f4-995f-98902e50d7fe.mp3",
+      "source_sha256": "c2c15c888b101c99c2ebcb1f873f6eaff31c876e7243724949666c36d0866fa4",
+      "wav_sha256": "7c26087d977929ac8b62c1eea6659e252e041943a547cc58f361ed08ae0e40de",
+      "terms": [
+        "bug fixes",
+        "Anwendung"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-125",
+      "metadata_line": 125,
+      "source": "data/german_english/audio/41b807ba-0951-461f-963d-3002ff744723.mp3",
+      "source_sha256": "b548078927680574d2a29c6e37661a1ea50cc4f7c5c0d493381429f97027685a",
+      "wav_sha256": "5cddf801649662be81b430843d6ce0129857e8cea6386a67a6f16a57b51228e6",
+      "terms": [
+        "Tabs"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        },
+        {
+          "direction": "de-en",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-138",
+      "metadata_line": 138,
+      "source": "data/german_english/audio/d3f60d40-a0bd-4e65-a6ad-06a0c4384478.mp3",
+      "source_sha256": "cd6591e9d605f8671684c1b9661956d9727ccbcc0a6eae66981dc45c54c848dd",
+      "wav_sha256": "91298bad894d74ffb6429f21c9f49c635d6ee45d0a0bd8b7a88055e66412a781",
+      "terms": [
+        "pushed to production",
+        "kritischen Tests"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-168",
+      "metadata_line": 168,
+      "source": "data/german_english/audio/41a722e0-d0a4-462a-857e-060c1d851f97.mp3",
+      "source_sha256": "e0f624bb365fb2a28e11cd87deb59171cd853e93c26e49d6120ee12958e924eb",
+      "wav_sha256": "e978fcc9553eee364c0df0822d5f893daac3b97e353fcf98e89c9100963428d1",
+      "terms": [
+        "Implementierung"
+      ],
+      "switches": [
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-172",
+      "metadata_line": 172,
+      "source": "data/german_english/audio/92a3f2ad-54e1-428a-872d-0765fc867711.mp3",
+      "source_sha256": "51396108077d60441134343d0544305677941a0c4fcb325b31f694bc8d445ceb",
+      "wav_sha256": "53412fc765b6ed38debb5f005dcf4681cdd5e8f875ea66b5014dbdb5ceba405c",
+      "terms": [
+        "Streaming-Dienste"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        },
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-201",
+      "metadata_line": 201,
+      "source": "data/german_english/audio/4926ca50-08f3-476f-abfe-3599d0547950.mp3",
+      "source_sha256": "8306d0aa80fdc94c0daf6265f80c5544f11c1418b9fd123219d0ad02512fb997",
+      "wav_sha256": "a6a3790318156285e8d8df0b58c587aca9413f1d0a88743664c31c996ce74f67",
+      "terms": [],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": true
+        },
+        {
+          "direction": "en-de",
+          "within_sentence": true
+        }
+      ]
+    },
+    {
+      "id": "perle-204",
+      "metadata_line": 204,
+      "source": "data/german_english/audio/4897bc56-9885-46d8-8331-27fb15958ff2.mp3",
+      "source_sha256": "be36ad7b2a303cdb10ce290ce3e4f6a86ef100725db3043aabaebb7856d9c78f",
+      "wav_sha256": "a5ebe93995c4450b1ca274d8c73bb4af836356357429bc4dbcaaa35e9f37c4ed",
+      "terms": [
+        "Akkulaufzeit"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-280",
+      "metadata_line": 280,
+      "source": "data/german_english/audio/42ac4a69-1006-41e8-a202-e0c17f988b1c.mp3",
+      "source_sha256": "349585df17b6b064472ee1826a95f9910380e3ba071b137cff619a0e245f343e",
+      "wav_sha256": "304b16a6bb4d6a3f3dec4cf83e6cad996a66a0c241ff1df6e0b1c7b973a5dee7",
+      "terms": [
+        "hard restart"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": false
+        },
+        {
+          "direction": "en-de",
+          "within_sentence": false
+        }
+      ]
+    },
+    {
+      "id": "perle-296",
+      "metadata_line": 296,
+      "source": "data/german_english/audio/ec3499ec-15ee-4db5-a8f2-72220724825e.mp3",
+      "source_sha256": "fc29084baf03729613d300710254e0697ce4954b13930366415c4d66f8b5b1b7",
+      "wav_sha256": "2831bf40cd2531709181b0367a8014011f02429a99609af07530c8d28396cd9a",
+      "terms": [
+        "user interface"
+      ],
+      "switches": [
+        {
+          "direction": "de-en",
+          "within_sentence": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "dataset": "google/fleurs",
+  "dataset_url": "https://huggingface.co/datasets/google/fleurs",
+  "license": "CC-BY-4.0",
+  "parquet_revision": "168de341b3db6859a9bac1c50a2ef5e3b47647e0",
+  "split": "test",
+  "scope": "Human read speech. One distinct technical or scientific prompt in each locale per ID. The prompts are mostly encyclopedic; this slice cannot establish shell-command accuracy.",
+  "selection": "For each prompt, choose the WAV with first lexicographic source basename. Terms were marked from the reference before scoring.",
+  "transcode": "ffmpeg 8.1.3 -ac 1 -ar 16000 -c:a pcm_s16le -fflags +bitexact",
+  "locales": {
+    "de_de": {
+      "parquet_path": "de_de/test/0000.parquet",
+      "parquet_sha256": "3b40c214cabd603f1ddbf3da0499f7780975d6c56b75240f07a8990dbb7a6c07",
+      "clips": [
+        {
+          "prompt": 1687,
+          "parquet_row": 442,
+          "source_wav": "18306148757630670005.wav",
+          "source_sha256": "d8bfbf179e5654a53b2486a3f753d623b5c2421fe543c1ce324551c0418f76d6",
+          "pcm_sha256": "a59c136aa0762de6ffe2064f5d5f6ca4df2edc709798b38ec5ff312053e6dcf6",
+          "technical_terms": [
+            "Segregation"
+          ]
+        },
+        {
+          "prompt": 1692,
+          "parquet_row": 208,
+          "source_wav": "13785217042026043005.wav",
+          "source_sha256": "a65986066a6fe4d3c0142437d1a82fac35730ab92196a2ed86b8e2e574fe654a",
+          "pcm_sha256": "62afc8adc4a9dda6bdbd3adc90ab218232e2b1ec06dc6f49adedba8e3b2f06a9",
+          "technical_terms": [
+            "Atomkraftwerk"
+          ]
+        },
+        {
+          "prompt": 1698,
+          "parquet_row": 215,
+          "source_wav": "13918255098618291503.wav",
+          "source_sha256": "57e0d2903b881ee73c4295769bda1522e38f24a1f6d5982059ba3d874222bc0a",
+          "pcm_sha256": "c1196fa78010d4b1db1fdddbf6d645692f8c5c7300a04d47e6a0c889fb6187be",
+          "technical_terms": [
+            "Atome"
+          ]
+        },
+        {
+          "prompt": 1714,
+          "parquet_row": 56,
+          "source_wav": "10991454026397809707.wav",
+          "source_sha256": "cf03b9e9b728c6a5ea7183339447caa472e5411ce9322519bd6c172bcab9d7c1",
+          "pcm_sha256": "efe2bd656d988370b2b3892d072589cd12300a8e0c6952d6f5c60640a2cf75a8",
+          "technical_terms": [
+            "Teleskope"
+          ]
+        },
+        {
+          "prompt": 1715,
+          "parquet_row": 52,
+          "source_wav": "10936392554848150051.wav",
+          "source_sha256": "0e86c28ab2e7106b433c52dd2355ddcc0b2f41e36be04e63c37eaeaa59dffe02",
+          "pcm_sha256": "5180c0c33aec5a4ae26490d35d781cd4280a8f3f89d28726ee6f130354fc94c2",
+          "technical_terms": [
+            "automatisierten System"
+          ]
+        },
+        {
+          "prompt": 1729,
+          "parquet_row": 490,
+          "source_wav": "2835934118517986318.wav",
+          "source_sha256": "7ec032f1c029cbee366834a2415f57f2dadd88b5dfdb97d7b3e8d7f0088e6b1c",
+          "pcm_sha256": "971df963141fe9a141bba80e1829970a360cec58e7686829add351c9cd432d00",
+          "technical_terms": [
+            "Vorgängerversionen"
+          ]
+        },
+        {
+          "prompt": 1743,
+          "parquet_row": 344,
+          "source_wav": "16566492515725856337.wav",
+          "source_sha256": "5f3fd29170d33b5ec9565f3100868e7bd5e47d1cee88cd05cbb12de55b2372b0",
+          "pcm_sha256": "0d2bf76c5f99a88034aa9e0906a8692873d744dae9c04b5b0b734850406415be",
+          "technical_terms": [
+            "technologischen Determinismus"
+          ]
+        },
+        {
+          "prompt": 1744,
+          "parquet_row": 791,
+          "source_wav": "8406658841011085908.wav",
+          "source_sha256": "af4b4ff9d9ffcb27bac61d6a93ed46b2da3b4db098d05df56a0384bc17f798a2",
+          "pcm_sha256": "9db9608d407a7eef8af7c9f501739e2ca6958ce8813dc395e900a3e66dae2d19",
+          "technical_terms": [
+            "Rossby-Zahl"
+          ]
+        },
+        {
+          "prompt": 1757,
+          "parquet_row": 598,
+          "source_wav": "4912300559226683422.wav",
+          "source_sha256": "c1a9774155a2af49dda8fca95c29c218af31f6431c275f14ce99153b65fa294e",
+          "pcm_sha256": "b5d5cd91ffb85c5dbdf50e4bf762cdb37549ac04516ccd42987a88ec18530ef3",
+          "technical_terms": [
+            "Keimbahnzellen"
+          ]
+        },
+        {
+          "prompt": 1766,
+          "parquet_row": 696,
+          "source_wav": "6613669354083366567.wav",
+          "source_sha256": "911f891032e2484a445f787ca2086c04558a1dc594669402be7a7669bfc47e7d",
+          "pcm_sha256": "eb12ae0fd9e5c0c06cdd3322d97df5388d5277df0d3c57795bf866435bb9bd56",
+          "technical_terms": [
+            "instabile Kerne"
+          ]
+        },
+        {
+          "prompt": 1775,
+          "parquet_row": 445,
+          "source_wav": "1835772318932847100.wav",
+          "source_sha256": "cc15d6cf5396d96fb6859571042582c26afa4e4f40d14eaa53e443aa914c0e41",
+          "pcm_sha256": "1b346fec3580bedbfc7dc2978c782bd72db1218f85b08083334bbaaa4c9e5602",
+          "technical_terms": [
+            "Mikroexpressionen"
+          ]
+        },
+        {
+          "prompt": 1785,
+          "parquet_row": 822,
+          "source_wav": "908881885657929661.wav",
+          "source_sha256": "da4c0ac837d518449ff59be9a2b3a70621ed9762172eaa1c9f133006b500a5d6",
+          "pcm_sha256": "26af6047c04f3880fd862dee64752d4e544482bac40528e601b517afe7609936",
+          "technical_terms": [
+            "Computerprogramms"
+          ]
+        },
+        {
+          "prompt": 1798,
+          "parquet_row": 112,
+          "source_wav": "11955192556101782814.wav",
+          "source_sha256": "ecbb1197230f154ce48f39d8990107571eed483b1782e71406f9e7270401ca28",
+          "pcm_sha256": "812a6a1148ab7157e0f7e3f691fefbfb188fec8f087b5ba768ef1714f6f8e1f9",
+          "technical_terms": [
+            "TogiNet Radio"
+          ]
+        },
+        {
+          "prompt": 1814,
+          "parquet_row": 91,
+          "source_wav": "116671316040599931.wav",
+          "source_sha256": "698950465058865cec55bdcbfdd02a563e44dd1f8186af3c0c7f77594c83e9d8",
+          "pcm_sha256": "33eaf1b1fff1e4491a63199cf6ddeb38aa07a93dd243ce5030168db472c7ca98",
+          "technical_terms": [
+            "Wasserstoffionen"
+          ]
+        },
+        {
+          "prompt": 1820,
+          "parquet_row": 253,
+          "source_wav": "14746099547215924567.wav",
+          "source_sha256": "233a2a8d4e46dd5fdce6981d60a08e6c437ae64e56f68783bfde62294ea1c7ce",
+          "pcm_sha256": "20b834a1cece3a5203d44c94b341ef5fc0b8469f563625bb30550c098d3e9bc8",
+          "technical_terms": [
+            "Computerbildschirmen"
+          ]
+        },
+        {
+          "prompt": 1823,
+          "parquet_row": 85,
+          "source_wav": "11483238450854783006.wav",
+          "source_sha256": "9dd71a3b6999f70e50ab027e917f19a1b99c414344abe25139ea3e16745014ea",
+          "pcm_sha256": "ed33c6f160542a77dc356171969ad7db27349d2694b091f936bc72cd70a94889",
+          "technical_terms": [
+            "Verkehrsfluss"
+          ]
+        },
+        {
+          "prompt": 1850,
+          "parquet_row": 274,
+          "source_wav": "15084361234414811209.wav",
+          "source_sha256": "a6fcedd2ff99421c159ec35f934ef97763f3ab1e6324240e022534abeacdf230",
+          "pcm_sha256": "f899a640b3acb8c4ecedaa8d504113c7d1081152f4aeb37ac53cde4daf4622eb",
+          "technical_terms": [
+            "Basisstation"
+          ]
+        },
+        {
+          "prompt": 1862,
+          "parquet_row": 11,
+          "source_wav": "10240730312646485406.wav",
+          "source_sha256": "c9d1ade20c467adc98fe23fcf31f28292f4b0ee6370babd783e4b22f843c4395",
+          "pcm_sha256": "13204831a0f3d086d10d8a82b79a04c381ee5f1f7f6992d95030f7c23fd126fc",
+          "technical_terms": [
+            "NextGen"
+          ]
+        },
+        {
+          "prompt": 1890,
+          "parquet_row": 30,
+          "source_wav": "1051177360594616241.wav",
+          "source_sha256": "fc0e03a6350e1d2ca731977d84a02ceba661bd8e4fcd5c81279b2e6a3c58bea7",
+          "pcm_sha256": "f01a22ad6a5fb724dab8caad7263a437b8f4b1be5fa78d860fb67d10b3f0dcf9",
+          "technical_terms": [
+            "Forschungsteleskope"
+          ]
+        },
+        {
+          "prompt": 1901,
+          "parquet_row": 316,
+          "source_wav": "15989900063013807337.wav",
+          "source_sha256": "0ddaa68d6eb02cc141d0f6b2a814318ab74f974f6da1fcc5760ffe5656897445",
+          "pcm_sha256": "13a7ee7a6110613919c3023d35feb3632f472d25e17cc39604bb84e4c854dac9",
+          "technical_terms": [
+            "Computerwissenschaften"
+          ]
+        },
+        {
+          "prompt": 1925,
+          "parquet_row": 265,
+          "source_wav": "14980998472745884841.wav",
+          "source_sha256": "d25ec70eb9d3071343135a327a3911cab06616c31a70c68eba539e3167a2a5d4",
+          "pcm_sha256": "94451c5137bf7ede71e785f706621e9f296d9aaf75399b1706ec833a1bac6e9e",
+          "technical_terms": [
+            "Sagittarius-Galaxie"
+          ]
+        },
+        {
+          "prompt": 1938,
+          "parquet_row": 196,
+          "source_wav": "13556643934894880169.wav",
+          "source_sha256": "ddd6fe4a96fed4ebef80f851ee6c5ff4dabfb8368205fb4957429d1faa0200ad",
+          "pcm_sha256": "3e3853fe12aca2a75c7889d9f85fa3a1db48bebffef72d21e9f4138df4b12bca",
+          "technical_terms": [
+            "Infektionsschutz"
+          ]
+        },
+        {
+          "prompt": 1962,
+          "parquet_row": 99,
+          "source_wav": "11779845243495606467.wav",
+          "source_sha256": "0b438df15a5dcfb26d6e16b2f60c7d9cdd361d0b159c90ba4b094720309f9bfc",
+          "pcm_sha256": "ce7fa1ba0241ed927fd931e24ff06b81ea8cf89bdc8b05f8951c4112792ad15c",
+          "technical_terms": [
+            "pH-Level"
+          ]
+        },
+        {
+          "prompt": 1995,
+          "parquet_row": 194,
+          "source_wav": "13487372113404359938.wav",
+          "source_sha256": "9bc86edd45743065bca0ea70204aef6e0e3cde5451a6f94e4a3027f3c1092383",
+          "pcm_sha256": "9e011b88775673563d6ca7ebf0d2a10b06820aeda48800b0f6f2a2d8702a6423",
+          "technical_terms": [
+            "Software"
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "parquet_path": "en_us/test/0000.parquet",
+      "parquet_sha256": "6428a4d04d3aac29e16b45e039bb1470a8bd7aa334cf92f7984c9c520d1f234d",
+      "clips": [
+        {
+          "prompt": 1687,
+          "parquet_row": 148,
+          "source_wav": "13888599635337906526.wav",
+          "source_sha256": "8e0aa814569107c65a6cc0d7ba30cfcdc627ab81048b22d3b7bb82c0683f3201",
+          "pcm_sha256": "8cae96fd853a92d303bd8eb2e15d2bbe513aa29f28cef2973db3cea4324acd2c",
+          "technical_terms": [
+            "Segregation"
+          ]
+        },
+        {
+          "prompt": 1692,
+          "parquet_row": 200,
+          "source_wav": "15494714124475485422.wav",
+          "source_sha256": "92c14f848a90588c18977698caa672da58c69c87ca558d0cbdad29abd251bd59",
+          "pcm_sha256": "b8b9790bcfe00589463647d32c319527c9f082ab3fbda1b35d9817b6d355842e",
+          "technical_terms": [
+            "nuclear agency"
+          ]
+        },
+        {
+          "prompt": 1698,
+          "parquet_row": 74,
+          "source_wav": "11966709226632417907.wav",
+          "source_sha256": "1a3aa144d204717bd2823910c5f7fee921c86767575cb9484513d5dad1d20bbd",
+          "pcm_sha256": "36718ccfb636286c28b33bdd416b9df15e469c5dbfe591dc9e6d07ca749b7816",
+          "technical_terms": [
+            "atoms"
+          ]
+        },
+        {
+          "prompt": 1714,
+          "parquet_row": 368,
+          "source_wav": "3005219570158977238.wav",
+          "source_sha256": "975711c5ce03ead55bea1671fe1dd69a8b34771bd33aa631c7f413f20c4d40da",
+          "pcm_sha256": "925ad1d9dda4fb501babcfa127c30460c534bcd35a03a6ea83f3198ea73446f6",
+          "technical_terms": [
+            "telescopes"
+          ]
+        },
+        {
+          "prompt": 1715,
+          "parquet_row": 523,
+          "source_wav": "6845248534284654.wav",
+          "source_sha256": "34044008c4cc3d0ff774a136b4a112ae61567aace8583ffa69289de55543c40a",
+          "pcm_sha256": "a043cf246cbd8a609e90bcbae4ac28f133ad42313040aed8df2631c060273038",
+          "technical_terms": [
+            "automated system"
+          ]
+        },
+        {
+          "prompt": 1729,
+          "parquet_row": 11,
+          "source_wav": "10383288285905292158.wav",
+          "source_sha256": "76e349546fc73bf40326c0ac33d62b87ffe7b5455afd825f431494e2f7690a8c",
+          "pcm_sha256": "3ff72c7924a53b0becdba410fba00ba04310426609f9e7c4b94967d56dcf4af8",
+          "technical_terms": [
+            "website"
+          ]
+        },
+        {
+          "prompt": 1743,
+          "parquet_row": 294,
+          "source_wav": "17837018222808398366.wav",
+          "source_sha256": "b8015f8217c3474b344c25d47b51cb0c2624d76bfc71225764fe992d3d6f8718",
+          "pcm_sha256": "67dbb4392ecedaa0fd5bc59a40437f05f1e274808b61650220208586bb497b76",
+          "technical_terms": [
+            "technological determinism"
+          ]
+        },
+        {
+          "prompt": 1744,
+          "parquet_row": 395,
+          "source_wav": "3562415917464695718.wav",
+          "source_sha256": "842a7425bdeab7346c8a18876603ebf580a75ac86e5de2d0eb37a79b6fa9b4f7",
+          "pcm_sha256": "16010a8842fe928d1579e52b678fbaba33adca759b0638d0d7de56c5b8feba2c",
+          "technical_terms": [
+            "Rossby number"
+          ]
+        },
+        {
+          "prompt": 1757,
+          "parquet_row": 78,
+          "source_wav": "12156117084384995618.wav",
+          "source_sha256": "43b07f973f308c9e52fb594f2333cda9df737675c11080a13d2d9c376f08a2bc",
+          "pcm_sha256": "b7c7220612ac97c3a8c935e982ced006761ccb1bac7e9f9694f29261eacb949e",
+          "technical_terms": [
+            "germ-line cells"
+          ]
+        },
+        {
+          "prompt": 1766,
+          "parquet_row": 424,
+          "source_wav": "4312337355143990691.wav",
+          "source_sha256": "ea4a489f19979dc61cd00ee8640becabd138b1a314908c0836265ab5a0c81eae",
+          "pcm_sha256": "cbdd0076317f5374de790fa5ad4b8301a4dd8f2e23c01b0866c55a366b8b6571",
+          "technical_terms": [
+            "unstable nuclei"
+          ]
+        },
+        {
+          "prompt": 1775,
+          "parquet_row": 274,
+          "source_wav": "17477520783262554049.wav",
+          "source_sha256": "481e9148fb391ffbdd9e247dca45a5844142616d30daf63d9b20562b25b9ff19",
+          "pcm_sha256": "a16fadf642547308123274de964662d74a16a60b681a0fbf3b3c391296c540e6",
+          "technical_terms": [
+            "micro-expressions"
+          ]
+        },
+        {
+          "prompt": 1785,
+          "parquet_row": 548,
+          "source_wav": "7411546787616977704.wav",
+          "source_sha256": "79b72e5934890dcf070f38f37d963e15fa4d1f8c0f6589b9b6b248fd5c1415dd",
+          "pcm_sha256": "b60099577638936dfd441d42cbec675e874a6801c40d56fec53afbbdfde7add9",
+          "technical_terms": [
+            "computer program"
+          ]
+        },
+        {
+          "prompt": 1798,
+          "parquet_row": 80,
+          "source_wav": "1218355507714944126.wav",
+          "source_sha256": "444319be1b91142f25961903c4b31630134a6f9464bb290b7b0e10b09b74ca9a",
+          "pcm_sha256": "d9daa944f2867321b7c22c5f6ad9c94c6218aac381c1866f958ca84fa0b101e6",
+          "technical_terms": [
+            "TogiNet Radio"
+          ]
+        },
+        {
+          "prompt": 1814,
+          "parquet_row": 60,
+          "source_wav": "11559094331412401332.wav",
+          "source_sha256": "1601a4599ee795a79f49e7f484733b1a30a4f9f8ca828d719751c8d28213fd80",
+          "pcm_sha256": "60c5f6e6fe646150fe47ebcee4f4aca118d911d934becd935b49afdc561afdd5",
+          "technical_terms": [
+            "Hydrogen ions"
+          ]
+        },
+        {
+          "prompt": 1820,
+          "parquet_row": 338,
+          "source_wav": "2381187994276969930.wav",
+          "source_sha256": "12f826271227aa1337a8b1ba8ed926e1510acddeee49ab803a3d10b4c68c21c2",
+          "pcm_sha256": "84c061b8611ce7e17c21241d4d006e1a973bd696500129d705d2e6a56e688e46",
+          "technical_terms": [
+            "computer screens"
+          ]
+        },
+        {
+          "prompt": 1823,
+          "parquet_row": 158,
+          "source_wav": "14210445503617137582.wav",
+          "source_sha256": "c64a5ef027808f4d0e70c3e90a490c99b65306ffad3c563e1bf23fcfd6f20d6b",
+          "pcm_sha256": "efdc14023bbb616fbbbdf3aae6145e1625d076c3f6826e3769677d24d390a800",
+          "technical_terms": [
+            "Traffic Flow"
+          ]
+        },
+        {
+          "prompt": 1850,
+          "parquet_row": 193,
+          "source_wav": "15199695878621076767.wav",
+          "source_sha256": "ef4bc493e3f94fc8bf553c930739acf1d06d9668daf2267bf8f692f59d3271d6",
+          "pcm_sha256": "06b6ad9b34d292029db67808a73277ad54dc0eaacd68b907bf686643f169fba5",
+          "technical_terms": [
+            "base station"
+          ]
+        },
+        {
+          "prompt": 1862,
+          "parquet_row": 151,
+          "source_wav": "13963903782504043145.wav",
+          "source_sha256": "a57ef51dde45e4dcd9ec795752d906b1e022cf9c67bc4b23e3375e2b9d348283",
+          "pcm_sha256": "d755302f697a5518332966753655f6031f90cfdad9abe55857b647cb9e625996",
+          "technical_terms": [
+            "NextGen"
+          ]
+        },
+        {
+          "prompt": 1890,
+          "parquet_row": 56,
+          "source_wav": "11525263464519603482.wav",
+          "source_sha256": "c0996d5550e436d59a44587a1c436e9b7f248b81cde6b18d0a88b9934a6d0453",
+          "pcm_sha256": "3e916b79efbf59537743d50237957d7541cf89c388d853026cdeb3fe4dbf8387",
+          "technical_terms": [
+            "research telescopes"
+          ]
+        },
+        {
+          "prompt": 1901,
+          "parquet_row": 505,
+          "source_wav": "6354316372780583820.wav",
+          "source_sha256": "00407fb0dbccb5265cb68fd5b668889a4eb0699d5873269b58747856f7536efc",
+          "pcm_sha256": "8f7dfd40e1e7c95539d7021b2c209d74f875703afffb10a73f98ce9d7953d57a",
+          "technical_terms": [
+            "computer science"
+          ]
+        },
+        {
+          "prompt": 1925,
+          "parquet_row": 416,
+          "source_wav": "4041283782469778574.wav",
+          "source_sha256": "cb8af3f60606a1aa7893f23dc0623103376163c46a5c19b6537b5847cef0d217",
+          "pcm_sha256": "fc4c9c19af9d21ccf569853716ea5f775f5ff12e37e41e4ea3ae22244bca3077",
+          "technical_terms": [
+            "Sagittarius galaxy"
+          ]
+        },
+        {
+          "prompt": 1938,
+          "parquet_row": 5,
+          "source_wav": "10235738076911595987.wav",
+          "source_sha256": "3802ffc3e69c66e0d2e66652015bff0c6b1b8498bfb8670623eb4e34bc9e008d",
+          "pcm_sha256": "c15df2cdf2811dde17f6086317a9aeb0f2cb4a9967204c6beac2cd87fadfb93b",
+          "technical_terms": [
+            "infection control"
+          ]
+        },
+        {
+          "prompt": 1962,
+          "parquet_row": 190,
+          "source_wav": "15038927295183526116.wav",
+          "source_sha256": "3d661c00c350820082088e46d6e3ad2d3ed07657243ee25334c0b4dd7cbdcd91",
+          "pcm_sha256": "e3f19244d71d96333fc1ba98b1e8e0a7d610a9babc45bf219e311cb6bc20998a",
+          "technical_terms": [
+            "pH level"
+          ]
+        },
+        {
+          "prompt": 1995,
+          "parquet_row": 304,
+          "source_wav": "18045112717362407063.wav",
+          "source_sha256": "01bab79fe0955b617bc8382862b18b65310aae727172b570b7cbc02c035a1e85",
+          "pcm_sha256": "460acb16edb387bda078d0455abb3a79a9ad6833d02c3b9d09ae61e981cee13d",
+          "technical_terms": [
+            "software"
+          ]
+        }
+      ]
+    }
+  }
+}

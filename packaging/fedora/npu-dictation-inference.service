@@ -1,0 +1,25 @@
+[Unit]
+Description=NPU Dictation FastFlowLM
+AssertPathExists=/etc/npu-dictation/model.env
+
+[Service]
+Type=exec
+User=npu-dictation
+Group=npu-dictation
+SupplementaryGroups=render
+LimitMEMLOCK=infinity
+PrivateNetwork=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+NoNewPrivileges=yes
+DevicePolicy=closed
+DeviceAllow=/dev/accel/accel0 rw
+StateDirectory=npu-dictation-state
+Environment=FLM_MODEL_PATH=/var/lib/npu-dictation
+Environment=FLM_DISABLE_UPDATE_CHECK=1
+Environment=FLM_LOG_CONTENT=0 FLM_LOG_RAW_OUTPUT=0
+EnvironmentFile=/etc/npu-dictation/model.env
+ExecStart=/usr/bin/python3 /usr/libexec/npu-dictation/require_loopback.py /usr/libexec/npu-dictation/fastflowlm/flm serve --host 127.0.0.1 --port 52625 --cors 0 --asr ${FLM_ASR_MODEL}
+ExecStartPost=/usr/bin/python3 /usr/libexec/npu-dictation/require_loopback.py /usr/bin/bash -c 'until (: </dev/tcp/127.0.0.1/52625) 2>/dev/null; do sleep 0.2; done'
+TimeoutStartSec=90

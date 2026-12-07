@@ -1,0 +1,49 @@
+#!/bin/bash
+set -eu
+
+root="$HOME/Library/Application Support/NPU Dictation Pilot"
+release="$root/parakeet-0.1.0"
+profile="$root/profile-parakeet"
+app="$release/OpenWhispr.app"
+domain="gui/$(/usr/bin/id -u)"
+label=local.npu-dictation.parakeet
+job="$domain/$label"
+
+fail() {
+    /usr/bin/osascript - "$1" <<'APPLESCRIPT'
+on run argv
+    display alert "NPU Dictation Pilot" message (item 1 of argv) as critical
+end run
+APPLESCRIPT
+    exit 1
+}
+
+# The earlier Whisper pilot used the same port. Retire only its named jobs,
+# and give an open copy a chance to finish before changing the endpoint.
+legacy="$root/releases/1.12.2/OpenWhispr.app/Contents/MacOS/OpenWhispr"
+if /bin/ps -axo command= | /usr/bin/awk -v path="$legacy" 'index($0,path)==1 {found=1} END {exit !found}'; then
+    fail 'Quit the earlier OpenWhispr pilot, then open NPU Dictation Pilot again.'
+fi
+for previous in local.npu-dictation.bridge local.npu-dictation.whisper; do
+    if /bin/launchctl print "$domain/$previous" >/dev/null 2>&1; then
+        /bin/launchctl bootout "$domain/$previous" || fail 'The earlier speech service could not stop.'
+    fi
+done
+
+if ! /bin/launchctl print "$job" >/dev/null 2>&1; then
+    /bin/launchctl bootstrap "$domain" "$HOME/Library/LaunchAgents/$label.plist" ||
+        fail 'The local Parakeet service could not be registered.'
+fi
+/bin/launchctl kickstart "$job" || fail 'The local Parakeet service could not start.'
+
+for ((attempt=0; attempt<95; attempt++)); do
+    if /usr/bin/curl --noproxy '*' -fsS --max-time 1 http://127.0.0.1:8765/v1/models 2>/dev/null |
+       /usr/bin/grep -Fq '"id": "parakeet-tdt-0.6b-v3"'; then
+        /usr/bin/open -n -a "$app" --args "--user-data-dir=$profile" --disable-background-networking ||
+            fail 'OpenWhispr could not open.'
+        exit 0
+    fi
+    /bin/sleep 1
+done
+
+fail 'Parakeet did not start. See Library/Application Support/NPU Dictation Pilot/logs/parakeet.log.'

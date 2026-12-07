@@ -1,0 +1,14 @@
+[Unit]
+Description=NPU Dictation Local Client Socket
+
+[Socket]
+ListenStream=/run/npu-dictation/asr.sock
+Service=npu-dictation-proxy.service
+SocketUser=root
+SocketGroup=npu-dictation
+SocketMode=0660
+DirectoryMode=0755
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

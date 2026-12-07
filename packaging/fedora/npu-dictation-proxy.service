@@ -1,0 +1,15 @@
+[Unit]
+Description=NPU Dictation Unix Socket Proxy
+BindsTo=npu-dictation-inference.service
+After=npu-dictation-inference.service
+JoinsNamespaceOf=npu-dictation-inference.service
+
+[Service]
+User=npu-dictation
+Group=npu-dictation
+PrivateNetwork=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+NoNewPrivileges=yes
+ExecStart=/usr/bin/python3 /usr/libexec/npu-dictation/require_loopback.py /usr/lib/systemd/systemd-socket-proxyd 127.0.0.1:52625
