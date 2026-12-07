@@ -1,0 +1,3 @@
+# macOS / Apple Silicon
+
+Check `brew info --cask handy` and install with `brew install --cask handy`. Grant microphone and accessibility permissions. Test German and English. Build [whisper.cpp](https://github.com/ggml-org/whisper.cpp) with its documented Core ML option and matching encoder; verify server API and device placement with Instruments. Core ML may accelerate only the encoder. Foundation Models cleanup requires an adapter and does not guarantee exclusive ANE execution. Test OpenWhispr custom providers if supported; retain Handy fallback. See [monitoring](monitoring.md).

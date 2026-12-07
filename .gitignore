@@ -1,0 +1,9 @@
+__pycache__/
+*.wav
+*.mp3
+*.m4a
+*.log
+.env*
+diagnostics.txt
+telemetry.jsonl
+results/raw/

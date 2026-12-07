@@ -1,0 +1,3 @@
+# Benchmark protocol
+
+Use identical synthetic or redistributable English, German and mixed-language clips with technical terminology. Record fixture hashes, reference text, OS, driver, runtime, model and versions. Run five cold and twenty warm trials per backend. Report median and p95 latency, real-time factor, word error rate, correction regressions, CPU/GPU/NPU activity, power where available and concurrent GPU throughput. Separate API from shortcut-to-insertion latency. Record failed trials. Verify placement with profiler/context evidence; disclose fallback. Test offline privacy. Acceptance: correct insertion, no meaning-changing edits on fixtures, measured improvement in latency, energy or GPU contention versus baseline. No results yet.

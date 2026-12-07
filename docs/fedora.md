@@ -1,0 +1,3 @@
+# Fedora KDE / AMD XDNA 2
+
+Install Handy from upstream RPM/AppImage for a baseline. Test global shortcuts and insertion on Wayland and XWayland. Run `bash scripts/diagnose.sh`. Check `/dev/accel/`, amdxdna and device permissions. Follow version-specific [FastFlowLM](https://github.com/ROCm/FastFlowLM) and [Lemonade](https://github.com/lemonade-sdk/lemonade) instructions; Fedora compatibility remains unverified. Test Whisper and Qwen models via the local API probe; use separate ports if required. Do not change device permissions globally. See [monitoring](monitoring.md).
