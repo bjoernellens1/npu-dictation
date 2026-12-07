@@ -7,7 +7,7 @@ accelerated encoder and CPU decoding.
 ## Run the pilot
 
 Install the Fedora 44 KDE RPM with the qualified XDNA runtime, or build
-and install the Apple Silicon ZIP. Both profiles use a local
+and install the Apple Silicon `.pkg`. Both profiles use a local
 transcription endpoint with cleanup disabled.
 [Installation](docs/pilot-release.md) · [Fedora packaging](packaging/fedora/README.md) ·
 [Mac packaging](packaging/macos/README.md)

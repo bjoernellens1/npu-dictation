@@ -23,7 +23,7 @@ trap 'rm -rf -- "$stage"' EXIT
 package="$stage/$name"
 launcher="$package/Launcher.app/Contents"
 runtime="$package/Payload/runtime"
-mkdir -p "$launcher/MacOS" "$runtime/scripts" "$package/Notices"
+mkdir -p "$launcher/MacOS" "$launcher/Resources" "$runtime/scripts" "$package/Notices"
 
 printf '%s  %s\n' bb421db87110a886832eab167602e965c6e1f6915ff6f688fc8b21be7309cab4 "$frontend" |
     /usr/bin/shasum -a 256 -c
@@ -51,9 +51,10 @@ for name, expected in document['files'].items():
 PY
 
 cp "$repo/scripts/"{coreml_audio_bridge,parakeet_audio_bridge,qualify_speech}.py "$runtime/scripts/"
-/usr/bin/ditto "$repo/packaging/fedora/openwhispr-pilot-leveldb" "$package/Settings"
+/usr/bin/ditto "$repo/packaging/fedora/openwhispr-pilot-leveldb" "$launcher/Resources/Settings"
 install -m 0755 "$here/Install.command" "$package/Install.command"
 install -m 0755 "$here/launch-pilot" "$launcher/MacOS/launch-pilot"
+install -m 0755 "$here/configure-pilot" "$launcher/Resources/configure-pilot"
 install -m 0644 "$here/Info.plist" "$launcher/Info.plist"
 /usr/bin/codesign --force --sign - "$package/Launcher.app"
 
@@ -62,7 +63,7 @@ cp "$fluid_license" "$package/Notices/FluidAudio-LICENSE"
 cp "$repo/packaging/LICENSE.OpenWhispr" "$package/Notices/OpenWhispr-LICENSE"
 (
     cd "$package"
-    /usr/bin/find Install.command Launcher.app Settings Payload/runtime Notices -type f -print0 |
+    /usr/bin/find Install.command Launcher.app Payload/runtime Notices -type f -print0 |
         /usr/bin/xargs -0 /usr/bin/shasum -a 256 > SHA256SUMS
 )
 /usr/bin/ditto -c -k --keepParent "$package" "$stage/$name.zip"

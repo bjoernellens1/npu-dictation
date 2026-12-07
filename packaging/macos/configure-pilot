@@ -1,0 +1,49 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+
+resources=$(cd -- "$(dirname -- "$0")" && pwd -P)
+root="$HOME/Library/Application Support/NPU Dictation Pilot"
+release="$root/parakeet-0.1.0"
+profile="$root/profile-parakeet"
+storage="$profile/Local Storage"
+agents="$HOME/Library/LaunchAgents"
+job="$agents/local.npu-dictation.parakeet.plist"
+
+for path in "$root" "$release" "$profile" "$storage" "$storage/leveldb" "$agents" "$job"; do
+    [[ ! -L $path ]] || { printf 'Expected a real path at %s\n' "$path" >&2; exit 1; }
+done
+mkdir -p "$root/logs" "$storage" "$agents"
+
+if [[ ! -d $storage/leveldb ]]; then
+    /usr/bin/ditto "$resources/Settings" "$storage/leveldb"
+    if [[ ! -e $profile/.env && ! -L $profile/.env ]]; then
+        printf '%s\n' 'DICTATION_KEY=Control+Alt+J' > "$profile/.env"
+    fi
+fi
+
+/usr/bin/python3 - "$release" "$root/logs/parakeet.log" "$job" <<'PY'
+import os
+from pathlib import Path
+import plistlib
+import sys
+import tempfile
+
+release, log, path = map(Path, sys.argv[1:])
+runtime = release / 'runtime'
+job = {
+    'Label': 'local.npu-dictation.parakeet',
+    'ProgramArguments': ['/usr/bin/python3', '-m', 'scripts.parakeet_audio_bridge',
+                         '--worker', str(runtime / 'parakeet-worker'),
+                         '--model-dir', str(runtime / 'model')],
+    'WorkingDirectory': str(runtime),
+    'EnvironmentVariables': {'PATH': str(runtime / 'ffmpeg') + ':/usr/bin:/bin'},
+    'StandardOutPath': '/dev/null',
+    'StandardErrorPath': str(log),
+}
+content = plistlib.dumps(job)
+if not path.exists() or path.read_bytes() != content:
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as file:
+        file.write(content)
+    os.replace(file.name, path)
+PY

@@ -1,8 +1,16 @@
 # NPU Dictation Pilot for Apple Silicon
 
-Unzip the pilot and open `Install.command`. It installs into your home
-directory. Apple Command Line Tools provide the Python interpreter used
-by the local audio adapter. The shipped frontend is OpenWhispr 1.12.2.
+Open the native `.pkg` in Installer and choose your home folder. The
+package installs into your account without administrator access. If
+you have the ZIP, extract it and open `Install.command`. Apple Command
+Line Tools provide Python for the local audio adapter. The shipped
+frontend is OpenWhispr 1.12.2.
+
+For a trusted local build, you can also install from Terminal.
+
+```bash
+installer -pkg npu-dictation-pilot-0.1.0-macos-arm64.pkg -target CurrentUserHomeDirectory
+```
 
 Open **NPU Dictation Pilot** from your home **Applications** folder.
 Quit the earlier Whisper pilot first if it is open. Press
@@ -56,3 +64,19 @@ bash packaging/macos/build_pilot_zip.sh \
 
 The build checks the frontend archive hash, the signed OpenWhispr
 bundle and the 21 pinned model files. The ZIP is written to `dist/`.
+
+## Build the native `.pkg`
+
+Wrap the ZIP from the current build in a native Installer package.
+
+```bash
+bash packaging/macos/build_pilot_pkg.sh \
+  dist/npu-dictation-pilot-0.1.0-macos-arm64.zip dist
+installer -dominfo -pkg dist/npu-dictation-pilot-0.1.0-macos-arm64.pkg
+```
+
+Installer should list only `CurrentUserHomeDirectory`. The launcher
+creates the private profile and user LaunchAgent on the first run.
+The recipe produces an unsigned `.pkg` for local installation. For
+outside distribution, use Developer ID signing and Apple notarization.
+[Apple's packaging and signing guide](https://developer.apple.com/documentation/xcode/packaging-mac-software-for-distribution)

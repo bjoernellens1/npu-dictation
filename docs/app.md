@@ -60,7 +60,8 @@ gates are open.
 
 ## macOS profile
 
-Unzip the Apple Silicon pilot package and run `Install.command`. Open
+Open the native Apple Silicon `.pkg` in Installer and choose your home
+folder. If you have the ZIP, extract it and run `Install.command`. Open
 **Finder → Home → Applications → NPU Dictation Pilot**. The launcher
 starts the local Parakeet V3 service on demand, then opens the signed
 OpenWhispr 1.12.2 app with its own profile. The Self-Hosted endpoint is

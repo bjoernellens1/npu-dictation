@@ -5,6 +5,7 @@ root="$HOME/Library/Application Support/NPU Dictation Pilot"
 release="$root/parakeet-0.1.0"
 profile="$root/profile-parakeet"
 app="$release/OpenWhispr.app"
+resources=$(cd -- "$(dirname -- "$0")/../Resources" && pwd -P)
 domain="gui/$(/usr/bin/id -u)"
 label=local.npu-dictation.parakeet
 job="$domain/$label"
@@ -29,6 +30,10 @@ for previous in local.npu-dictation.bridge local.npu-dictation.whisper; do
         /bin/launchctl bootout "$domain/$previous" || fail 'The earlier speech service could not stop.'
     fi
 done
+
+/usr/bin/python3 -c 'import sys; assert sys.version_info >= (3, 9)' ||
+    fail 'Install Apple Command Line Tools with xcode-select --install, then open the pilot again.'
+"$resources/configure-pilot" || fail 'The pilot profile could not be prepared.'
 
 if ! /bin/launchctl print "$job" >/dev/null 2>&1; then
     /bin/launchctl bootstrap "$domain" "$HOME/Library/LaunchAgents/$label.plist" ||
